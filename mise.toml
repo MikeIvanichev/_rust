@@ -32,7 +32,7 @@ mr-boxington = "1.23.0"
 "cargo:clippy-sarif" = { version = "0.8.0", depends = "rust" }
 "cargo:sarif-fmt" = { version = "0.8.0", depends = "rust" }
 # LINT.IfChange(committed_version)
-committed = "1.1.11"
+committed = "1.1.12"
 # LINT.ThenChange(
 #     //.github/workflows/committed.yaml:committed_version,
 #     //.pre-commit-config.yaml:committed_version,
