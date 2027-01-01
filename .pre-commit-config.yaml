@@ -29,7 +29,7 @@ repos:
       - id: typos
   - repo: https://github.com/crate-ci/committed
     # LINT.IfChange(committed_version)
-    rev: v1.1.11
+    rev: v1.1.12
     # LINT.ThenChange(
     #     //.github/workflows/committed.yaml:committed_version,
     #     //mise.toml:committed_version,
