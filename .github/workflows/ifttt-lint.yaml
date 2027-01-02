@@ -23,5 +23,5 @@ jobs:
           persist-credentials: false
       - name: Run ifttt-lint
         # LINT.IfChange(ifttt_lint_version)
-        uses: simonepri/ifttt-lint@41ad27c50e223731b5f33d7cd45a215259211692 # v0.11.2
+        uses: simonepri/ifttt-lint@9522af55717f816cf8b639df2b4d369314b538bc # v0.11.4
         # LINT.ThenChange(//.pre-commit-config.yaml:ifttt_lint_version)
