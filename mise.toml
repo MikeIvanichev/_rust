@@ -24,7 +24,7 @@ rust = [
   ] },
   # LINT.ThenChange(//Cargo.toml:msrv)
 ]
-mr-boxington = "1.23.0"
+mr-boxington = "2.7.1"
 "cargo:cargo-deny" = { version = "0.20.2", depends = "rust" }
 "cargo:cargo-hack" = { version = "0.6.45", depends = "rust" }
 "cargo:cargo-llvm-cov" = { version = "0.9.1", depends = "rust" }
